@@ -1,5 +1,1 @@
-- [ ] Update Header.tsx classes to use dark: variants
-- [ ] Update Footer.tsx classes to use dark: variants
-- [ ] Update Button.tsx classes to use dark: variants
-- [ ] Update other UI components (Input, etc.) if needed
-- [ ] Test the theme toggle functionality
+I did the project by myself 
